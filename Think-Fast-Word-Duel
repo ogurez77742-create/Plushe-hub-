@@ -1,9 +1,4 @@
--- Plushe Hub UI lib
--- made for Real Executor. sUNC is only needed for configs and custom file icons (writefile / readfile / getcustomasset)
--- usage example is at the very bottom of the file
--- flags that start with "_" are not saved as plain flags (theme, snow, glass and watermark have their own config blocks)
 
--- services
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
 local UserInputService = game:GetService("UserInputService")
@@ -52,7 +47,6 @@ local COLOR_KEYS = {"Background", "Sidebar", "Card", "Stroke", "Element", "Text"
 local Theme = {WindowTransparency = 0, Corner = 12}
 for k, v in pairs(Presets["Frost"]) do Theme[k] = v end
 
--- watermark anchor presets (ax/ay = AnchorPoint, px/py = scale, ox/oy = pixel offset)
 local WM_POSITIONS = {
     ["Top Left"]      = {ax = 0,   ay = 0, px = 0,   py = 0, ox = 16,  oy = 64},  -- a bit lower so it isn't under the roblox menu button
     ["Top Center"]    = {ax = 0.5, ay = 0, px = 0.5, py = 0, ox = 0,   oy = 20},
